@@ -1,6 +1,8 @@
 <?php
 session_start();
 
+// first commit
+
 class EventController
 {
     private $conn;
